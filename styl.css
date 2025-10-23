@@ -1,0 +1,257 @@
+@font-face {
+    font-family: Poppins;
+    src: url(fonts/Poppins-Regular.ttf);
+    font-weight: normal;
+}
+@font-face {
+    font-family: Poppins;
+    src: url(fonts/Poppins-ExtraBold.ttf);
+    font-weight: bold;
+}
+
+html {
+    background: #414042;
+}
+
+body {
+    font: 14px "Poppins";
+    background: #ffffff;
+    color: #414042;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 100px 0px 0px 0px;
+    min-width: 960px;    
+}
+
+.avatar {
+    float: right;
+    width: 25%;
+    height: auto;
+    padding-left: 10px;
+    filter: grayscale(0.1);
+}
+
+article h1,
+article h2,
+article h3,
+article h4,
+article h5,
+article h6 {
+    padding: 10px 0;
+    color: #9F5F80;
+}
+
+article h1 {
+    margin: 0;
+    font-size: 2.3em;
+    font-weight: bold;
+    text-transform: uppercase;
+    width: max-content;
+    border-bottom: 4px solid #FF8474;
+}
+
+article h2 {
+    font-size: 2em;
+}
+
+article header {
+    height: 80px;
+}
+
+article {
+    margin: 0 auto; 
+    max-width: 960px;
+    padding: 50px 50px 10px 50px;   
+}
+
+article section p {
+    margin-bottom: 1.5em;
+    line-height: 1.8em;
+}
+
+article section a {
+    color: #770f45;
+}
+
+.clean {
+    clear: both;
+}
+
+body > header {
+    height: 100px;
+    width: 100%;
+    background: #770f45;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    position: fixed;
+    z-index: 1;
+    top: 0;    
+    white-space: nowrap;
+}
+
+#logo {
+    height: 50px;
+    margin: auto 0 auto 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: url('images/logo.png') no-repeat;
+    background-size: 50px 50px;
+}
+
+#logo > * {
+    margin: 0 0 0 50px;    
+}
+
+#logo h1 {
+    font-weight: normal;
+    font-size: 1.5em;
+    line-height: 1.2em;
+    color: white;
+}
+
+#logo h1 span {
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+#logo small {
+    text-transform: uppercase;
+    font-size: 0.85em;
+}
+
+nav ul {
+    margin:0;
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+nav ul li {
+    padding: 0 25px;
+    margin: 0 25px;
+    font-size: 1em;
+    line-height: 1.3em;
+}
+
+nav ul a {
+    color: white;
+    padding: 5px 0;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+nav ul a:hover, 
+.active a {
+    border-bottom: 2px solid #FF8474;
+}
+
+.portfolio-button {
+    background: #FF8474;
+    color: beige;
+    font-size: 0.9em;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+}
+
+.contact-button {
+    background: #FF8474;
+    padding: 10px 20px;
+    border-radius: 20px;   
+}
+
+
+.contact-button:hover,
+.contact-button:active,
+.portfolio-button:hover,
+.portfolio-button:active {
+    filter: brightness(115%) contrast(85%);
+    border: 0;
+}
+
+footer {
+    box-sizing: border-box;
+    text-align: center;
+    height: 100px;
+    color: white;
+    background: #414042;
+    padding: 50px 0 0 0;
+    clip-path: polygon(0 30px, 100% 0, 100% 105%, 0 105%);
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+img.left {
+    width: 40px;    
+    height: auto;     
+    vertical-align: middle;    
+    margin-right: 10px; 
+}
+
+#skills td {
+    text-align: center;
+    width: 20%;
+    padding: 20px 10px;
+    vertical-align: top;
+    border: 1px solid #a79ea2;
+;
+}
+
+#skills img {    
+    max-width: 100px;     
+    height: auto;     
+    display: block;
+    margin: 0 auto;
+}
+
+#skills {
+    border-collapse: collapse;
+    max-width: 900px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+#portfolio {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; 
+    gap: 30px;
+    margin-top: 30px; 
+}
+
+#portfolio a {
+    text-decoration: none;
+    display: block;
+    max-width: 300px; 
+    width: 100%;   
+}
+
+#portfolio a:hover {
+    text-decoration: none;
+}
+
+#portfolio img {
+    border: 1px solid #a79ea2;
+    padding: 10px;
+    box-shadow: 4px 4px 10px #999999;    
+    width: 100%; 
+    height: auto; 
+    display: block;
+        
+    transition: all 0.3s ease-in-out; 
+}
+
+#portfolio a:hover img {
+    transform: translateY(-5px); 
+    box-shadow: 6px 6px 12px #666666; }
+
+
+
+
